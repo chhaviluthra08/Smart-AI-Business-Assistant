@@ -6,4 +6,4 @@ chroma_db/
 *.db
 .env
 credentials.json
-EOF
+EOFbackend/venv/
