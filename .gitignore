@@ -1,1 +1,9 @@
-backend/venv/
+venv/
+node_modules/
+*.pyc
+__pycache__/
+chroma_db/
+*.db
+.env
+credentials.json
+EOF
