@@ -63,18 +63,3 @@ npm install
 npm run dev
 ```
 
-## Default Credentials
-On the first run, the system automatically seeds a default admin user. Use these credentials to log in and view the Admin Dashboard:
-- **Email:** `admin@example.com`
-- **Password:** `admin123`
-
-## Usage
-1. Navigate to `http://localhost:5173/login`.
-2. Toggle to "Sign Up" and create an account.
-3. Sign in to access the App. Admin users will see the **Dashboard**; standard users go straight to Chat.
-4. Navigate to the **Chat** to interact with the AI Assistant. Try conversing like a potential client to trigger the Lead Capture logic.
-5. Check the **Dashboard** (if Admin) to see the captured lead, workflows, and conversations appear.
-6. The backend provides an auto-generated API reference at `http://localhost:8000/docs`.
-
-## Known Limitations
-- **Workflow Automations Fallback**: Real integrations for Gmail, Calendar, and Sheets expect a valid Google Cloud Service Account `credentials.json` located in the `backend/` folder. If this file is missing or invalid, the workflows will gracefully fall back, catch the failure, log it, and return a fallback response to the AI agent.
